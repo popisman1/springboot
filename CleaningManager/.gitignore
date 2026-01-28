@@ -1,0 +1,28 @@
+# Ignorera IDE-specifika filer
+nbproject/
+nbproject/private/
+.nb-gradle/
+.nbintellij/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
+
+# Maven byggfiler
+**/target/
+**/dist/
+**/build/
+**/out/
+
+# NetBeans specifika filer
+**/nbactions.xml
+**/nb-configuration.xml
+
+# Klassfiler
+**/*.class
+**/*.jar
+**/*.war
+**/*.ear
+
+
